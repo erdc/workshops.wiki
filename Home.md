@@ -2,7 +2,7 @@ Welcome to the workshops wiki!
 
 Restrooms are located outside the CHL conference facility to the right.   
 
-The CHL break room has vending machines available for drinks and light snacks.  The break room is behind the staircase in the main CHL foyer.  You can also walk through the courtyard right outside the conference facility.   
+The CHL break room has vending machines available for drinks and light snacks.  The break room is behind the staircase in the main CHL foyer.  You can also walk through the courtyard outside the conference facility.   
 
 Breakout rooms for Friday's discussions are the Main Conf Room (Rm 200) and the CHL Classroom (Rm 244). Both rooms are located passed the break room and up 1 flight of stairs. 
 
